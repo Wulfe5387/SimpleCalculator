@@ -272,11 +272,7 @@ public class CalculatorController {
             return;
         }
         double value = Double.parseDouble(displayField.getText());
-        if (value == (long) value) {
-            displayField.setText(String.valueOf((long) value / 100));
-        } else {
-            displayField.setText(String.valueOf(value / 100));
-        }
+        displayField.setText(String.valueOf(value / 100));
     }
 
     @FXML
